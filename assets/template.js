@@ -57,8 +57,8 @@
     var slidesArr = c.slides || [];
     var slides = slidesArr.map(function (s, i) {
       var color = { navy: 'navy', blue: 'blue', red: 'red' }[s.color] || 'navy';
-      var img = s.image ? ' has-img" style="background-image:url(&quot;' + esc(u(s.image)) + '&quot;)' : '';
-      return '      <article class="slide ' + color + img + '" aria-roledescription="slide" aria-label="' + (i + 1) + ' / ' + slidesArr.length + '">\n' +
+      return '      <article class="slide ' + color + (s.image ? ' has-img' : '') + '" aria-roledescription="slide" aria-label="' + (i + 1) + ' / ' + slidesArr.length + '">\n' +
+        (s.image ? '        <img class="ph" src="' + esc(u(s.image)) + '" alt=""' + (i ? ' loading="lazy"' : '') + ' decoding="async">\n' : '') +
         '        <div class="wrap">\n' +
         (s.image ? '' : '          <img class="mk" src="' + esc(u('assets/mark-white.png')) + '" width="286" height="371" alt="">\n') +
         '          <div class="tx"><h2>' + esc(fill(L(s.h))) + '</h2><p>' + esc(fill(L(s.p))) + '</p>' + (L(s.cta) ? '<a class="btn white" href="' + href(s.target) + '">' + esc(fill(L(s.cta))) + '</a>' : '') + '</div>\n' +

@@ -12,7 +12,7 @@
   var TABS = [['genel', 'Genel ve logo'], ['menu', 'Menü ve düğmeler'], ['slider', 'Slider'], ['markalar', 'Markalar'], ['hakkimizda', 'Hakkımızda'], ['kanallar', 'Satış kanalları'], ['iletisim', 'İletişim'], ['alt', 'Alt bilgi']];
   var KIND = {
     logo: { max: 1400, type: 'image/png', name: 'logo' }, favicon: { max: 512, type: 'image/png', name: 'favicon' },
-    og: { max: 1200, type: 'image/jpeg', name: 'paylasim' }, slide: { max: 1920, type: 'image/jpeg', name: 'slayt' }, icon: { max: 128, type: 'image/png', name: 'ikon' }
+    og: { max: 1200, type: 'image/jpeg', name: 'paylasim' }, slide: { max: 2400, type: 'image/jpeg', name: 'slayt' }, icon: { max: 128, type: 'image/png', name: 'ikon' }
   };
 
   /* ---------- yardımcılar ---------- */
@@ -178,7 +178,7 @@
         S.c.slides.map(function (s, i) {
           var b = 'slides.' + i;
           return card('Slayt ' + (i + 1), fSel(b + '.color', 'Zemin rengi', [['navy', 'Lacivert'], ['blue', 'Mavi'], ['red', 'Kırmızı']]) +
-            fImg(b + '.image', 'Arka plan görseli', 'slide', { clear: 1, cover: 1, dark: 1, hint: 'Görsel yoksa seçtiğiniz renk ve logo işareti görünür. Yatay, en az 1600 piksel genişliğinde bir fotoğraf önerilir.' }) +
+            fImg(b + '.image', 'Arka plan görseli', 'slide', { clear: 1, cover: 1, dark: 1, hint: 'Ürünün sağda durduğu, sol tarafı boş, yatay bir görsel kullanın (3:1 oran, örneğin 2400 × 800 piksel). Görsel sağa yaslanır, yazı solda zemin renginin üstünde durur. Görsel yoksa renk ve logo işareti görünür.' }) +
             fTwo(b + '.h', 'Başlık') + fTwo(b + '.p', 'Metin', { area: 1 }) + fTwo(b + '.cta', 'Düğme yazısı', { hint: 'Boş bırakırsanız düğme görünmez.' }) + fSel(b + '.target', 'Düğme nereye götürsün', targets), rowTools('slides', i, n));
         }).join('') +
         '<p><button type="button" class="btn line" data-add="slide">Slayt ekle</button></p><br>' +

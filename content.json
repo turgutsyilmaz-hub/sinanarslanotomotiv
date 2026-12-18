@@ -163,10 +163,27 @@
   "slides": [
     {
       "color": "navy",
-      "image": "assets/uploads/slayt-mxshjajw.jpg",
-      "target": "cat:parts",
+      "image": "assets/uploads/slayt-sandik-motor.jpg",
+      "target": "contact",
       "h": {
         "tr": "Güvenilir ve Orijinal Sandık Motorlar",
+        "en": "Reliable and Genuine Crate Engines"
+      },
+      "p": {
+        "tr": "Sandığında gelen komple motor. Araç modelini ve motor kodunu bildirin, uygun motoru temin edelim.",
+        "en": "Complete engines delivered in their crate. Tell us the vehicle model and the engine code and we will source the right engine."
+      },
+      "cta": {
+        "tr": "Motor sorun",
+        "en": "Ask about an engine"
+      }
+    },
+    {
+      "color": "blue",
+      "image": "",
+      "target": "cat:parts",
+      "h": {
+        "tr": "Yedek parça",
         "en": "Spare parts"
       },
       "p": {
@@ -179,25 +196,8 @@
       }
     },
     {
-      "color": "blue",
-      "image": "",
-      "target": "cat:parts",
-      "h": {
-        "tr": "Sandık motor",
-        "en": "Crate engines"
-      },
-      "p": {
-        "tr": "Sandığında gelen komple motor. Araç modelini ve motor kodunu bildirin, uygun motoru temin edelim.",
-        "en": "Complete engines delivered in their crate. Tell us the vehicle model and the engine code and we will source the right engine."
-      },
-      "cta": {
-        "tr": "Motor sorun",
-        "en": "Ask about an engine"
-      }
-    },
-    {
-      "color": "red",
-      "image": "",
+      "color": "navy",
+      "image": "assets/uploads/slayt-motor-yagi.jpg",
       "target": "cat:oil",
       "h": {
         "tr": "Motor yağı",
@@ -210,6 +210,23 @@
       "cta": {
         "tr": "Yağ markalarını görün",
         "en": "See oil brands"
+      }
+    },
+    {
+      "color": "navy",
+      "image": "assets/uploads/slayt-lastik.jpg",
+      "target": "cat:tire",
+      "h": {
+        "tr": "Lastik",
+        "en": "Tires"
+      },
+      "p": {
+        "tr": "Lassa, Petlas, Pirelli, Goodyear ve diğer markalarda lastik. Toplam {tire} marka.",
+        "en": "Tires from Lassa, Petlas, Pirelli, Goodyear and other brands. {tire} brands in total."
+      },
+      "cta": {
+        "tr": "Lastik markalarını görün",
+        "en": "See tire brands"
       }
     }
   ],
