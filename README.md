@@ -1,14 +1,19 @@
 # Sinan Arslan Otomotiv kurumsal site
 
-sinanarslanotomotiv.com için tek sayfalık statik site. Derleme adımı yoktur; dosyalar olduğu gibi yayınlanır.
+sinanarslanotomotiv.com için iki dilli (Türkçe ve İngilizce) statik site. Derleme adımı yoktur; dosyalar olduğu gibi yayınlanır.
 
 ## Dosyalar
 
-- `index.html`: sayfanın tamamı
+- `index.html`: Türkçe sayfa
+- `en/index.html`: İngilizce sayfa
 - `assets/site.css`: stiller
-- `assets/favicon.svg`: sekme simgesi
+- `assets/site.js`: slider ve açılır marka kategorileri
+- `assets/logo.png`, `assets/favicon-32.png`, `assets/favicon-192.png`, `assets/apple-touch-icon.png`: logo ve sekme simgeleri
+- `assets/mark-white.png`: slaytlardaki süs, `assets/og.png`: paylaşım görseli
 - `robots.txt`, `sitemap.xml`: arama motorları için
 - `.nojekyll`: GitHub Pages'in dosyaları işlemeden yayınlaması için
+
+Bir metni değiştirirken iki dildeki sayfayı da güncelleyin.
 
 ## Yayın
 
@@ -26,4 +31,4 @@ Alan adı bağlanırken repo köküne içinde yalnızca `www.sinanarslanotomotiv
 
 ## İletişim bilgilerini ekleme
 
-`index.html` içinde `İLETİŞİM` yorumunu bulun. Yorumdaki satırları açıp gerçek bilgileri yazın, "kısa süre içinde" satırını silin.
+İki sayfada da `İLETİŞİM / CONTACT` yorumunu bulun. Yorumdaki satırları açıp gerçek bilgileri yazın, "kısa süre içinde" satırını silin.
