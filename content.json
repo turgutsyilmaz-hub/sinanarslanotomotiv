@@ -181,7 +181,7 @@
     {
       "color": "blue",
       "image": "",
-      "target": "contact",
+      "target": "cat:parts",
       "h": {
         "tr": "Sandık motor",
         "en": "Crate engines"
