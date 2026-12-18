@@ -12,8 +12,8 @@ sinanarslanotomotiv.com için iki dilli (Türkçe ve İngilizce) statik site. De
 - `tools/build.js`: sayfaları komut satırından yeniden üretir
 - `assets/site.css`: stiller
 - `assets/site.js`: slider ve açılır marka kategorileri
-- `assets/logo.png`, `assets/favicon-32.png`, `assets/favicon-192.png`, `assets/apple-touch-icon.png`: logo ve sekme simgeleri
-- `assets/mark-white.png`: slaytlardaki süs, `assets/og.png`: paylaşım görseli
+- `assets/logo-v2.png`, `assets/favicon-32.png`, `assets/favicon-192.png`, `assets/apple-touch-icon.png`: logo ve sekme simgeleri
+- `assets/mark-white.png`: slaytlardaki süs, `assets/og-v2.png`: paylaşım görseli
 - `robots.txt`, `sitemap.xml`: arama motorları için
 - `.nojekyll`: GitHub Pages'in dosyaları işlemeden yayınlaması için
 

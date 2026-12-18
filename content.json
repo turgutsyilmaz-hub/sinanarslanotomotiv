@@ -1,12 +1,12 @@
 {
   "v": 1,
   "site": {
-    "logo": "assets/logo.png",
+    "logo": "assets/logo-v2.png",
     "logoW": 989,
     "logoH": 220,
     "favicon": "assets/favicon-192.png",
     "touchIcon": "assets/apple-touch-icon.png",
-    "og": "assets/og.png",
+    "og": "assets/og-v2.png",
     "copyright": "© 2026 Sinan Arslan Otomotiv",
     "credit": "Created by Hey Hey Digital"
   },

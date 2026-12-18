@@ -224,7 +224,7 @@
 
   /* ---------- görünümler ---------- */
   function loginView(err) {
-    app.innerHTML = '<div class="login"><div class="box"><img src="../assets/logo.png" alt="Sinan Arslan Otomotiv"><h1>Site yönetimi</h1>' +
+    app.innerHTML = '<div class="login"><div class="box"><img src="../assets/logo-v2.png" alt="Sinan Arslan Otomotiv"><h1>Site yönetimi</h1>' +
       '<p class="mute">Giriş için bir GitHub erişim anahtarı gerekir. Anahtarı bir kez oluşturmanız yeterli:</p>' +
       '<ol><li><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub\'da yeni anahtar sayfasını</a> açın.</li><li>"Repository access" altında "Only select repositories" seçip <b>' + esc(CFG.repo) + '</b> reposunu işaretleyin.</li><li>"Permissions" altında "Contents" iznini "Read and write" yapın.</li><li>Anahtarı oluşturup aşağıya yapıştırın.</li></ol>' +
       (err ? '<p class="err">' + esc(err) + '</p>' : '') +
