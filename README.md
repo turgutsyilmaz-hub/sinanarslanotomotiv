@@ -17,7 +17,13 @@ Bir metni değiştirirken iki dildeki sayfayı da güncelleyin.
 
 ## Yayın
 
-GitHub Pages, `main` dalının kökünden yayınlar. `main` dalına gönderilen her değişiklik siteyi günceller.
+GitHub Pages, `gh-pages` dalının kökünden yayınlar. Değişiklikler iki dala birlikte gönderilir:
+
+```
+git push origin main main:gh-pages
+```
+
+Yayın adresi (alan adı bağlanana kadar): https://turgutsyilmaz-hub.github.io/sinanarslanotomotiv/
 
 Alan adı bağlanırken repo köküne içinde yalnızca `www.sinanarslanotomotiv.com` yazan bir `CNAME` dosyası eklenir ve DNS kayıtları açılır:
 
