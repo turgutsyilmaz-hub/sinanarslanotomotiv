@@ -1,0 +1,108 @@
+{
+  "v": 1,
+  "site": {
+    "logo": "assets/logo.png",
+    "logoW": 980,
+    "logoH": 220,
+    "favicon": "assets/favicon-192.png",
+    "touchIcon": "assets/apple-touch-icon.png",
+    "og": "assets/og.png",
+    "copyright": "© 2026 Sinan Arslan Otomotiv",
+    "credit": "Created by Hey Hey Digital"
+  },
+  "t": {
+    "title": { "tr": "Sinan Arslan Otomotiv | Yedek parça, sandık motor, motor yağı", "en": "Sinan Arslan Otomotiv | Spare parts, crate engines, engine oil" },
+    "desc": { "tr": "Sinan Arslan Otomotiv: {parts} araç markasında yedek parça, sandık motor, motor yağı, lastik ve akü. Özel servislere, filo şirketlerine ve yedek parçacılara doğrudan tedarik.", "en": "Sinan Arslan Otomotiv: spare parts for {parts} vehicle brands, crate engines, engine oil, tires and batteries. Direct supply to independent workshops, fleet companies and parts retailers." },
+    "og": { "tr": "Yedek parça, sandık motor ve motor yağı tedariki. Lastik ve aküde bilinen markalar.", "en": "Supply of spare parts, crate engines and engine oil. Well-known brands in tires and batteries." },
+    "h1": { "tr": "Sinan Arslan Otomotiv: yedek parça, sandık motor ve motor yağı tedariki", "en": "Sinan Arslan Otomotiv: supply of spare parts, crate engines and engine oil" },
+    "skip": { "tr": "İçeriğe geç", "en": "Skip to content" },
+    "menu": { "tr": "Menü", "en": "Menu" },
+    "navBrands": { "tr": "Markalar", "en": "Brands" },
+    "navAbout": { "tr": "Hakkımızda", "en": "About us" },
+    "navChannels": { "tr": "Satış kanalları", "en": "Sales channels" },
+    "navContact": { "tr": "İletişim", "en": "Contact" },
+    "portalBtn": { "tr": "Bayi portalı", "en": "Dealer portal" },
+    "slLabel": { "tr": "Öne çıkanlar", "en": "Highlights" },
+    "slPrev": { "tr": "Önceki slayt", "en": "Previous slide" },
+    "slNext": { "tr": "Sonraki slayt", "en": "Next slide" },
+    "slDot": { "tr": "{}. slayt", "en": "Slide {}" },
+    "brandsH": { "tr": "Markalar", "en": "Brands" },
+    "brandsP": { "tr": "Aşağıdaki markalarda kesintisiz hizmet veriyoruz. Listeyi görmek için kategoriye tıklayın.", "en": "We provide uninterrupted service for the brands below. Click a category to see the list." },
+    "fine": { "tr": "Marka adları sahiplerine aittir; yalnızca tedarik ettiğimiz ürünleri ve parçaların uyumlu olduğu araçları belirtmek için kullanılmıştır.", "en": "Brand names belong to their owners; they are used only to indicate the products we supply and the vehicles the parts are compatible with." },
+    "aboutH": { "tr": "Hakkımızda", "en": "About us" },
+    "chanH": { "tr": "Satış kanalları", "en": "Sales channels" },
+    "chanP": { "tr": "Kurumsal müşterilerimiz için bayi portalı, bireysel araç sahipleri için ayrı bir mağaza hazırlıyoruz.", "en": "We are preparing a dealer portal for our corporate customers and a separate store for individual vehicle owners." },
+    "b2bH": { "tr": "Bayi portalı", "en": "Dealer portal" },
+    "b2bAddr": { "tr": "b2b.sinanarslanotomotiv.com", "en": "b2b.sinanarslanotomotiv.com" },
+    "b2bP": { "tr": "Servisler, filolar ve yedek parçacılar için. Bayi girişiyle stok ve fiyatları görecek, siparişinizi çevrim içi vereceksiniz.", "en": "For workshops, fleets and parts retailers. With your dealer login you will see stock and prices and place your orders online." },
+    "b2bSoon": { "tr": "Şubat 2027'de açılıyor", "en": "Opening in February 2027" },
+    "shopH": { "tr": "ottomotiv.net", "en": "ottomotiv.net" },
+    "shopSub": { "tr": "Bireysel araç sahipleri için", "en": "For individual vehicle owners" },
+    "shopP": { "tr": "Yedek parça ve motor yağı satan perakende mağazamız.", "en": "Our retail store selling spare parts and engine oil." },
+    "shopSoon": { "tr": "Şubat 2027'de açılıyor", "en": "Opening in February 2027" },
+    "contactH": { "tr": "Bize ulaşın", "en": "Contact us" },
+    "contactP": { "tr": "Parça kodunu, şasi numarasını ya da aradığınız motoru iletin; stok ve fiyat bilgisiyle dönelim. Bayi portalına ön kayıt için de bize ulaşabilirsiniz.", "en": "Send us the part number, the chassis number or the engine you are looking for and we will get back to you with stock and price information. You can also contact us to pre-register for the dealer portal." },
+    "contactWait": { "tr": "İletişim bilgilerimiz kısa süre içinde burada olacak.", "en": "Our contact details will be here shortly." },
+    "lblPhone": { "tr": "Telefon", "en": "Phone" },
+    "lblWhatsapp": { "tr": "WhatsApp", "en": "WhatsApp" },
+    "lblMail": { "tr": "E-posta", "en": "E-mail" },
+    "lblAddr": { "tr": "Adres", "en": "Address" },
+    "footNote": { "tr": "ottomotiv.net, Sinan Arslan Otomotiv markasıdır.", "en": "ottomotiv.net is a Sinan Arslan Otomotiv brand." }
+  },
+  "slides": [
+    {
+      "color": "navy", "image": "", "target": "cat:parts",
+      "h": { "tr": "Yedek parça", "en": "Spare parts" },
+      "p": { "tr": "{parts} araç markası için bakım ve onarım parçaları. Parça kodunu ya da şasi numarasını iletin, doğru parçayı bulalım.", "en": "Maintenance and repair parts for {parts} vehicle brands. Send us the part number or the chassis number and we will find the right part." },
+      "cta": { "tr": "Araç markalarını görün", "en": "See vehicle brands" }
+    },
+    {
+      "color": "blue", "image": "", "target": "contact",
+      "h": { "tr": "Sandık motor", "en": "Crate engines" },
+      "p": { "tr": "Sandığında gelen komple motor. Araç modelini ve motor kodunu bildirin, uygun motoru temin edelim.", "en": "Complete engines delivered in their crate. Tell us the vehicle model and the engine code and we will source the right engine." },
+      "cta": { "tr": "Motor sorun", "en": "Ask about an engine" }
+    },
+    {
+      "color": "red", "image": "", "target": "cat:oil",
+      "h": { "tr": "Motor yağı", "en": "Engine oil" },
+      "p": { "tr": "Castrol, Mobil, Shell, Petrol Ofisi ve diğer markalarda motor yağı. Toplam {oil} marka.", "en": "Engine oil from Castrol, Mobil, Shell, Petrol Ofisi and other brands. {oil} brands in total." },
+      "cta": { "tr": "Yağ markalarını görün", "en": "See oil brands" }
+    }
+  ],
+  "cats": [
+    {
+      "id": "parts", "icon": "part", "iconImg": "",
+      "name": { "tr": "Yedek parça", "en": "Spare parts" },
+      "unit": { "tr": "araç markası", "en": "vehicle brands" },
+      "brands": ["BMW", "Fiat", "Ford", "Opel", "Peugeot", "Citroën", "BYD", "Jeep", "Land Rover", "MINI", "Alfa Romeo", "Jaguar", "Maserati", "DS Automobiles", "Dodge", "Chrysler", "Lancia", "Lincoln"]
+    },
+    {
+      "id": "oil", "icon": "oil", "iconImg": "",
+      "name": { "tr": "Motor yağı", "en": "Engine oil" },
+      "unit": { "tr": "marka", "en": "brands" },
+      "brands": ["Castrol", "Mobil", "Shell", "Petrol Ofisi", "TotalEnergies", "Opet Fuchs", "Elf", "Petronas", "LUBEX", "Speedol", "Lubrico", "ReXoil", "Xenol"]
+    },
+    {
+      "id": "tire", "icon": "tire", "iconImg": "",
+      "name": { "tr": "Lastik", "en": "Tires" },
+      "unit": { "tr": "marka", "en": "brands" },
+      "brands": ["Lassa", "Petlas", "Pirelli", "Goodyear", "Bridgestone", "Dunlop", "Falken", "Starmaxx", "Milestone", "Anlas", "Formula", "Sumitomo Rubber AKL", "Prometeon", "Billas"]
+    },
+    {
+      "id": "batt", "icon": "batt", "iconImg": "",
+      "name": { "tr": "Akü", "en": "Batteries" },
+      "unit": { "tr": "marka", "en": "brands" },
+      "brands": ["Mutlu Akü", "İnci Akü", "Yiğit Akü", "Çelik Akü", "Tunç", "GS Yuasa", "Asan", "Uğur Akü", "Platin", "EAS", "Esan Akü", "Akdeniz Akü", "Turbo Akü", "Yalçın Akü", "İnform", "Macpower", "AKO Akü", "Akor Akü", "Blizzaro", "Helden", "Hugël", "Povver Akü"]
+    }
+  ],
+  "about": [
+    { "tr": "Sinan Arslan Otomotiv; özel servislere, filo şirketlerine ve yedek parçacılara yedek parça, sandık motor ve motor yağı tedarik eder. Ürün yelpazemizi lastik ve akü tamamlar.", "en": "Sinan Arslan Otomotiv supplies spare parts, crate engines and engine oil to independent workshops, fleet companies and parts retailers. Tires and batteries complete our product range." },
+    { "tr": "{parts} araç markasında parça tedarik ediyor, müşterilerimizi yerinde ziyaret ederek ihtiyaçlarını sahada alıyoruz. Aradığınız ürünü parça koduyla, aracın şasi numarasıyla ya da motor koduyla sorabilirsiniz.", "en": "We supply parts for {parts} vehicle brands and visit our customers on site to take their requirements in the field. You can ask for the product you need by part number, the vehicle's chassis number or the engine code." }
+  ],
+  "contact": {
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "address": { "tr": "", "en": "" }
+  }
+}
